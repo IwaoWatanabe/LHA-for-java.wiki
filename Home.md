@@ -5,3 +5,5 @@ Nifty.com のサービス終了に伴い、オリジナルのサイト記事は�
 - [jLHA](https://web.archive.org/web/20160915131417/http://homepage1.nifty.com/dangan/Content/Program/Java/jLHA/jLHA.html) - LHA for Java - Internet Archive
 
 こちらはオリジナルのライセンスに従って、その複製を配布するものです。
+
+Pages に [API リファレンス](https://iwaowatanabe.github.io/LHA-for-java/)を配置しました。
