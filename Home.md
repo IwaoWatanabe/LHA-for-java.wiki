@@ -7,3 +7,8 @@ Nifty.com のサービス終了に伴い、オリジナルのサイト記事は�
 こちらはオリジナルのライセンスに従って、その複製を配布するものです。
 
 Pages に [API リファレンス](https://iwaowatanabe.github.io/LHA-for-java/)を配置しました。
+
+
+### 参考サイト
+
+- [Java で LZH 形式のファイルを解凍する](https://pages.michinobu.jp/t/programming/javalzh.html) 2010-10-02
